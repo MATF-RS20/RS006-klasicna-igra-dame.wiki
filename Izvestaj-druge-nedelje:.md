@@ -6,5 +6,5 @@ Dodata je opcija igre dva protivnika na jednom racunaru, gde nedostaje opcija no
 # Plan za sledecu nedelju
 ## Mladen Dobrasinovic
 1. Ispraviti neke greske u radu programa.
-2. Dodati nedostajucu grafiku za figuru koja je postala kralj.
+2. Dodati nedostajucu grafiku za figuru koja je postala dama.
 3. Omoguciti pocinjanje nove igre pritiskom na dugme. 
